@@ -1,0 +1,8 @@
+as in the paper, both halves: 1.20 (0.98 to 1.45), 155 slips
+R1 without Q/U: 1.22 (0.99 to 1.46), 155 slips
+R2 without Q/U and E/N: 1.30 (1.07 to 1.57), 153 slips
+closed half, as in the paper: 1.17 (0.85 to 1.53), 55 slips
+R3 closed half without Q/U: 1.18 (0.86 to 1.56), 55 slips
+R4 with the hostile three: 1.55 (1.30 to 1.83), 212 slips
+capital: 12.09 (10.30 to 14.40), 1866 slips
+Q/U slips 0 E/N 2

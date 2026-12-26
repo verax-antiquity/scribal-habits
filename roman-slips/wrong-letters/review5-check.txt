@@ -1,0 +1,12 @@
+S1 2.66 (2.12 to 3.25), 77 of 213, expected 28.9
+S2 9.38 (6.39 to 13.25), 29 of 116, expected 3.1
+S3 3.46 (2.55 to 4.67), 73 of 206, expected 21.1
+S4 capital 12.09 (6.21 to 22.02) | cursive, 16 1.20 (0.65 to 2.08) | cursive, 13 1.09 (0.58 to 2.01)
+S5 slips 4157
+   capital 28 pairs, 1866 slips, 44.9% of all; 17.3% expected by letter frequency
+   cursive 13 pairs, 107 slips, 2.6% of all; 11.0% expected by letter frequency
+   cursive (Mallon, moved later) 2 pairs, 20 slips, 0.5% of all; 2.7% expected by letter frequency
+   unrelated 120 pairs, 417 slips, 10.0% of all; 46.8% expected by letter frequency
+   sound or spelling 27 pairs, 1747 slips, 42.0% of all; 22.2% expected by letter frequency
+S6 repeats with a photo 54 of 213 ; at a line change 18
+   all records with a photo 18634 of 80573

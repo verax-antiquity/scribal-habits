@@ -1,0 +1,9 @@
+number,where_in_paper,script_or_file,how_to_get_it
+"82,450; 81,975; 80,573",Data,rows.csv,load.py
+"1,763 runs; 213; 579; 971",Data,rows.csv,"904 + 859; 107 + 106; 307 + 272; 490 + 481"
+"4,334 wrong letters",Data,"result-open.txt, result-closed.txt","2,414 + 1,920"
+predictions table,Results,"result-open.txt, result-closed.txt",linebreak.py open / closed
+"1.45, 0.74, 6.5, 2.7 and ranges",Results,debunk-result.txt,"debunk.py, '== both' block"
+three kinds,Results,debunk-types.txt,"debunk_types.py, '== both' block"
+checks table,What could be wrong,debunk-result.txt,"debunk.py, '== both' block"
+"2.5 (2.0 to 3.1); 127 of 213",Other limits,debunk-types.txt,last lines

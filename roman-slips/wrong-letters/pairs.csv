@@ -1,0 +1,191 @@
+pair,list,slips,expected_at_unrelated_rate,expected_by_letter_frequency_alone
+I/L,capital,361,12.9,60.4
+E/F,capital,359,2.8,13.0
+I/T,capital,337,17.8,83.1
+P/R,capital,114,3.7,17.4
+H/I,capital,83,2.4,11.2
+O/Q,capital,71,0.8,3.9
+E/L,capital,68,7.8,36.4
+F/I,capital,54,4.6,21.6
+L/T,capital,39,5.8,27.1
+B/R,capital,37,1.6,7.2
+E/T,capital,36,10.7,50.1
+N/U,capital,36,10.6,49.4
+I/P,capital,35,9.4,44.0
+F/T,capital,26,2.1,9.7
+C/O,capital,25,4.9,22.7
+I/N,capital,25,16.5,77.1
+D/O,capital,22,2.7,12.4
+A/N,capital,22,10.5,48.9
+B/D,capital,19,0.7,3.1
+A/M,capital,18,7.8,36.2
+D/P,capital,15,1.6,7.5
+D/I,capital,11,6.8,31.6
+H/N,capital,10,1.0,4.7
+F/L,capital,10,1.5,7.1
+D/R,capital,10,2.7,12.5
+G/O,capital,9,1.5,7.1
+B/E,capital,8,2.4,11.1
+H/M,capital,6,0.7,3.4
+A/I,cursive,26,25.1,117.3
+P/T,cursive,20,4.2,19.8
+A/R,cursive,14,9.9,46.3
+E/S,cursive,13,12.5,58.5
+C/I,cursive,10,12.4,58.0
+C/P,cursive,8,3.0,13.8
+B/L,cursive,8,1.3,6.0
+A/D,cursive,4,4.3,20.0
+E/N,cursive,2,10.0,46.5
+A/C,cursive,1,7.9,36.8
+A/P,cursive,1,6.0,27.9
+G/H,cursive,0,0.2,1.1
+Q/U,cursive,0,1.4,6.4
+I/S,"cursive (Mallon, moved later)",12,20.8,97.1
+A/X,"cursive (Mallon, moved later)",8,3.2,14.8
+E/I,sound or spelling,656,23.9,111.5
+C/G,sound or spelling,255,1.2,5.7
+O/U,sound or spelling,154,9.9,46.4
+M/N,sound or spelling,151,5.1,23.8
+I/U,sound or spelling,65,25.4,118.4
+A/E,sound or spelling,57,15.2,70.7
+C/Q,sound or spelling,51,0.7,3.1
+B/U,sound or spelling,41,2.5,11.7
+C/T,sound or spelling,35,5.6,26.0
+I/O,sound or spelling,35,15.5,72.5
+B/P,sound or spelling,32,0.9,4.4
+F/P,sound or spelling,29,1.1,5.1
+C/S,sound or spelling,28,6.5,30.4
+A/O,sound or spelling,26,9.9,46.0
+A/U,sound or spelling,23,16.1,75.1
+E/O,sound or spelling,19,9.4,43.7
+D/T,sound or spelling,17,3.0,14.2
+S/T,sound or spelling,14,9.3,43.6
+E/U,sound or spelling,12,15.3,71.4
+L/R,sound or spelling,10,5.1,23.8
+S/X,sound or spelling,10,2.6,12.3
+L/N,sound or spelling,6,5.4,25.2
+D/L,sound or spelling,6,2.2,10.3
+F/H,sound or spelling,5,0.3,1.3
+G/I,sound or spelling,4,3.9,18.1
+G/Q,sound or spelling,4,0.2,1.0
+B/M,sound or spelling,2,1.2,5.7
+C/E,unrelated,27,7.5,34.9
+N/R,unrelated,17,6.5,30.4
+E/P,unrelated,16,5.7,26.5
+M/S,unrelated,14,6.4,29.9
+I/R,unrelated,14,15.6,73.0
+C/L,unrelated,14,4.1,18.9
+R/S,unrelated,13,8.2,38.3
+R/T,unrelated,13,7.0,32.8
+E/H,unrelated,12,1.4,6.7
+G/S,unrelated,10,2.0,9.5
+U/X,unrelated,10,3.2,15.0
+L/P,unrelated,10,3.1,14.4
+E/R,unrelated,9,9.4,44.0
+B/S,unrelated,9,2.1,9.6
+N/T,unrelated,9,7.4,34.6
+M/U,unrelated,9,7.8,36.5
+N/S,unrelated,9,8.7,40.5
+A/H,unrelated,9,1.5,7.1
+H/R,unrelated,8,0.9,4.4
+L/S,unrelated,7,6.8,31.7
+F/S,unrelated,6,2.4,11.3
+C/X,unrelated,6,1.6,7.3
+D/N,unrelated,6,2.8,13.2
+B/F,unrelated,6,0.5,2.1
+C/D,unrelated,6,2.1,9.9
+T/X,unrelated,5,2.3,10.5
+L/U,unrelated,5,8.3,38.7
+E/G,unrelated,5,2.3,10.9
+B/C,unrelated,5,1.2,5.8
+C/R,unrelated,5,4.9,22.9
+O/S,unrelated,5,8.2,38.0
+H/L,unrelated,4,0.8,3.7
+P/S,unrelated,4,4.9,23.1
+H/T,unrelated,4,1.1,5.0
+A/Q,unrelated,4,1.3,6.3
+B/I,unrelated,4,3.9,18.4
+C/U,unrelated,4,8.0,37.1
+O/P,unrelated,3,3.7,17.2
+A/T,unrelated,3,11.3,52.7
+A/L,unrelated,3,8.2,38.3
+G/L,unrelated,3,1.3,5.9
+C/F,unrelated,3,1.5,6.8
+S/U,unrelated,3,13.3,62.1
+D/F,unrelated,3,0.8,3.7
+G/M,unrelated,3,1.2,5.6
+A/B,unrelated,3,2.5,11.6
+F/U,unrelated,3,3.0,13.8
+D/E,unrelated,3,4.1,19.1
+D/S,unrelated,3,3.6,16.6
+I/M,unrelated,3,12.2,57.1
+D/U,unrelated,3,4.3,20.2
+C/H,unrelated,3,0.8,3.5
+D/G,unrelated,2,0.7,3.1
+N/X,unrelated,2,2.1,9.8
+D/Q,unrelated,2,0.4,1.7
+M/P,unrelated,2,2.9,13.6
+T/U,unrelated,2,11.4,53.2
+R/U,unrelated,2,10.0,46.7
+D/M,unrelated,2,2.1,9.7
+O/R,unrelated,2,6.1,28.6
+M/T,unrelated,2,5.5,25.6
+O/T,unrelated,2,7.0,32.6
+H/S,unrelated,2,1.3,5.9
+B/T,unrelated,2,1.8,8.2
+A/S,unrelated,2,13.2,61.6
+L/X,unrelated,1,1.6,7.6
+G/R,unrelated,1,1.5,7.1
+B/H,unrelated,1,0.2,1.1
+D/X,unrelated,1,0.9,4.0
+E/Q,unrelated,1,1.3,6.0
+C/M,unrelated,1,3.8,17.9
+G/X,unrelated,1,0.5,2.3
+P/U,unrelated,1,6.0,28.2
+F/M,unrelated,1,1.4,6.7
+G/N,unrelated,1,1.6,7.5
+N/P,unrelated,1,3.9,18.3
+G/U,unrelated,1,2.5,11.6
+E/M,unrelated,1,7.4,34.4
+I/Q,unrelated,1,2.1,9.9
+F/N,unrelated,1,1.9,9.0
+H/Q,unrelated,1,0.1,0.6
+F/R,unrelated,1,1.8,8.5
+M/R,unrelated,1,4.8,22.5
+H/U,unrelated,1,1.5,7.2
+P/Q,unrelated,1,0.5,2.4
+Q/R,unrelated,1,0.8,3.9
+A/F,unrelated,1,2.9,13.7
+F/Q,unrelated,1,0.2,1.2
+B/G,unrelated,0,0.4,1.8
+M/X,unrelated,0,1.5,7.2
+F/G,unrelated,0,0.5,2.1
+G/P,unrelated,0,0.9,4.3
+H/P,unrelated,0,0.6,2.7
+Q/S,unrelated,0,1.1,5.2
+N/O,unrelated,0,6.5,30.2
+C/N,unrelated,0,5.2,24.2
+B/N,unrelated,0,1.6,7.7
+B/X,unrelated,0,0.5,2.3
+O/X,unrelated,0,2.0,9.2
+H/X,unrelated,0,0.3,1.4
+H/O,unrelated,0,0.9,4.4
+F/O,unrelated,0,1.8,8.5
+P/X,unrelated,0,1.2,5.6
+M/O,unrelated,0,4.8,22.4
+A/G,unrelated,0,2.5,11.5
+M/Q,unrelated,0,0.7,3.1
+N/Q,unrelated,0,0.9,4.1
+L/M,unrelated,0,4.0,18.6
+Q/X,unrelated,0,0.3,1.3
+B/O,unrelated,0,1.5,7.2
+D/H,unrelated,0,0.4,1.9
+F/X,unrelated,0,0.6,2.7
+E/X,unrelated,0,3.0,14.1
+I/X,unrelated,0,5.0,23.4
+L/O,unrelated,0,5.1,23.7
+B/Q,unrelated,0,0.2,1.0
+L/Q,unrelated,0,0.7,3.2
+Q/T,unrelated,0,1.0,4.5
+G/T,unrelated,0,1.7,8.1
+R/X,unrelated,0,2.0,9.2

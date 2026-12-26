@@ -1,0 +1,20 @@
+== half 0
+repeat 2+: 107 slips, 82 find spots, 31 at a line change, plain chance 7.7, fair chance 13.7, ratio to fair 2.26 (1.64 to 3.04)
+repeat 1: 307 slips, 176 find spots, 52 at a line change, plain chance 24.6, fair chance 20.5, ratio to fair 2.53 (1.85 to 3.43)
+other extra: 490 slips, 236 find spots, 42 at a line change, plain chance 33.1, fair chance 40.3, ratio to fair 1.04 (0.75 to 1.37)
+swap: 2414 slips, 571 find spots, 147 at a line change, plain chance 177.6, fair chance 183.4, ratio to fair 0.80 (0.69 to 0.92)
+-- inside words
+repeat 2+: 61 slips, 48 find spots, 15 at a line change, plain chance 4.6, fair chance 1.7, ratio to fair 8.71 (5.08 to 12.60)
+repeat 1: 256 slips, 147 find spots, 39 at a line change, plain chance 20.4, fair chance 6.4, ratio to fair 6.14 (4.42 to 7.91)
+other extra: 349 slips, 175 find spots, 10 at a line change, plain chance 23.3, fair chance 4.8, ratio to fair 2.09 (0.94 to 3.37)
+swap: 1850 slips, 469 find spots, 46 at a line change, plain chance 135.0, fair chance 33.7, ratio to fair 1.36 (1.02 to 1.74)
+== half 1
+repeat 2+: 106 slips, 77 find spots, 46 at a line change, plain chance 7.2, fair chance 14.8, ratio to fair 3.11 (2.36 to 3.90)
+repeat 1: 272 slips, 166 find spots, 30 at a line change, plain chance 21.1, fair chance 15.0, ratio to fair 2.00 (1.36 to 2.92)
+other extra: 481 slips, 249 find spots, 55 at a line change, plain chance 33.1, fair chance 37.7, ratio to fair 1.46 (1.11 to 1.83)
+swap: 1920 slips, 577 find spots, 149 at a line change, plain chance 146.6, fair chance 159.3, ratio to fair 0.94 (0.82 to 1.08)
+-- inside words
+repeat 2+: 55 slips, 47 find spots, 14 at a line change, plain chance 3.6, fair chance 1.3, ratio to fair 10.43 (5.79 to 15.78)
+repeat 1: 230 slips, 144 find spots, 20 at a line change, plain chance 18.0, fair chance 4.7, ratio to fair 4.22 (2.53 to 6.19)
+other extra: 361 slips, 189 find spots, 10 at a line change, plain chance 23.3, fair chance 4.8, ratio to fair 2.09 (0.89 to 3.45)
+swap: 1432 slips, 482 find spots, 40 at a line change, plain chance 106.1, fair chance 25.7, ratio to fair 1.56 (1.11 to 2.01)

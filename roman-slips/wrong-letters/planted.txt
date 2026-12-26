@@ -1,0 +1,4 @@
+0% planted (0 slips): seen 0 of 60, middle figure 1.04
+1% planted (23 slips): seen 58 of 60, middle figure 1.50
+2% planted (46 slips): seen 60 of 60, middle figure 1.98
+3% planted (70 slips): seen 60 of 60, middle figure 2.48

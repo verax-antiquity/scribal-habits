@@ -1,0 +1,5 @@
+{'repeats on texts with no line change': 1, 'repeats': 214}
+outer start: 18 of 211 at a line change, fair chance 30.5, ratio 0.59 (0.34 to 0.87)
+join: 77 of 213 at a line change, fair chance 28.5, ratio 2.70 (2.16 to 3.25)
+outer end: 14 of 209 at a line change, fair chance 24.8, ratio 0.56 (0.32 to 0.82)
+inside a copy: 12 of 908 at a line change, fair chance 22.1, ratio 0.54 (0.22 to 0.79)

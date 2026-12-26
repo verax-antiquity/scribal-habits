@@ -1,0 +1,20 @@
+number,where_in_paper,script_or_file,how_to_get_it
+"80,573; 40,958; 39,615; 2,441; 1,941; 2,324; 1,833; 4,157",Data,rows.csv and result-corrected-open.txt and result-corrected-closed.txt,"sums; 2,441 is 2,324 + 117 and 1,941 is 1,833 + 108"
+"corrected column; 5.1 in the explored half",Results,result-corrected-closed.txt and result-corrected-open.txt,lookalikes.py open / closed
+frozen column,Results,result-closed.txt,as-frozen/lookalikes.py closed
+"1.20; checks table; 0.78",Results and checks,debunk-result.txt,"debunk.py, '== both' block, E5 and E6 lines"
+"C/S 4.2 and 4.4; 28; P/T 20; B/L 8; A/R 14; E/N 2",Results,debunk-result.txt,last four lines
+"26 and 48 of 4,157",Results,debunk-result.txt,last line
+"58 of 60, 60 of 60, 0 of 60",Method,planted.txt,planted.py
+"60 of 60, 43 of 60 (first run); 49 slips read",Transparency and limits,claims.md,seen beforehand (not rerun)
+"380; 3,777; review table; E/U 12, B/D 19, C/T 35, P/R 114, I/L 361",Data and Results and checks,review-check.txt,"review_check.py; 380 = 4,157 - 3,777"
+"61 against 71; 64 against 15; 92 and 114",Results,debunk-result.txt,"sums of the pairs line: 26+12+13+10, 25.1+20.8+12.5+12.4, 28+20+8+8, 6.5+4.2+1.3+3.0; 26+66 and 48+66"
+"1,866 capital slips",Discussion,debunk-result.txt,E1 both
+"1.54, 1.32, C/E 27, N/R 17, R/S 13",What could be wrong,review2-check.txt,review2_check.py
+"by date, all columns; 7 of 817 and 16 of 1,356; capital 13.3 (11.2 to 15.9)",What could be wrong,review3-check.txt,"review3_check.py; 7 = 27 - 20, 16 = 76 - 60"
+"1.22, 1.30, without Q/U and E/N",Result 2,review4-check.txt,review4_check.py
+"repeats: every figure in Result 1 and its checks",Result 1,../repeats/numbers.csv,see that file; linebreak.py rerun 26 December 2026 with the same output
+"outer ends: 18 of 211, 77 of 213, 14 of 209",Result 1,../repeats/ends-check.txt,ends_check.py
+"4,382 wrong letters",Data,rows.csv,"2,441 + 1,941"
+"stricter comparisons; redrawing pairs; 17% 45% 11% 3%; 54 and 18 photographs",Results,review5-check.txt,review5_check.py
+"208 and 5 of 213",What could be wrong,btext-check.csv,"btext_check.py gives 206; HD033304 and HD045157 also stand twice, and the five left are damaged, all read by Claude"

@@ -1,0 +1,9 @@
+repeat 2+: 106 slips, 77 find spots, 46 at a line change, plain chance 7.2, fair chance 14.8, ratio to fair 3.11 (2.35 to 4.01)
+repeat 1: 272 slips, 166 find spots, 30 at a line change, plain chance 21.1, fair chance 15.0, ratio to fair 2.00 (1.36 to 2.88)
+other extra: 481 slips, 249 find spots, 55 at a line change, plain chance 33.1, fair chance 37.7, ratio to fair 1.46 (1.12 to 1.83)
+swap: 1920 slips, 577 find spots, 149 at a line change, plain chance 146.6, fair chance 155.6, ratio to fair 0.96 (0.84 to 1.09)
+-- inside words only
+repeat 2+: 55 slips, 47 find spots, 14 at a line change, plain chance 3.6, fair chance 1.3, ratio to fair 10.43 (5.85 to 15.59)
+repeat 1: 230 slips, 144 find spots, 20 at a line change, plain chance 18.0, fair chance 4.7, ratio to fair 4.21 (2.46 to 6.18)
+other extra: 361 slips, 189 find spots, 10 at a line change, plain chance 23.3, fair chance 4.8, ratio to fair 2.09 (0.85 to 3.48)
+swap: 1432 slips, 482 find spots, 40 at a line change, plain chance 106.1, fair chance 21.3, ratio to fair 1.88 (1.36 to 2.41)

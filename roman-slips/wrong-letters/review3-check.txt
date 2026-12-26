@@ -1,0 +1,5 @@
+13 frozen cursive pairs; 16 with Mallon's C/S, A/X, I/S; 19 with C/E, N/R, R/S as well
+capital, unrelated as in the paper 12.09 (10.26 to 14.42), 1866 against 417
+capital, C/E N/R R/S taken off the unrelated list 13.26 (11.17 to 15.91), 1866 against 360
+ending by 250 | 13: 1.12 (0.70 to 1.56), 39 against 161 | 16: 1.30 (0.92 to 1.69), 60 against 152 | 19: 1.50 (1.04 to 1.96), 76 against 136
+from 250 | 13: 0.83 (0.48 to 1.36), 15 against 78 | 16: 0.83 (0.54 to 1.27), 20 against 76 | 19: 0.98 (0.65 to 1.44), 27 against 69

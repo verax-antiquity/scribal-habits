@@ -1,0 +1,105 @@
+
+== open
+as frozen R 2.26 (1.65 to 3.06), 31 of 107 at a line change
+inside words R 8.71 (5.13 to 12.56), 15 of 61 at a line change
+B9 wrong letters inside words 1.36 (1.02 to 1.72), 46 of 1850 at a line change
+   wrong letters at the start of a word 0.67 (0.57 to 0.80), 101 of 564 at a line change
+B1 repeats inside words / wrong letters inside words 6.38 (3.58 to 10.18), 15 of 61 at a line change
+   all repeats / all wrong letters 2.82 (1.96 to 3.92), 31 of 107 at a line change
+B2 no jumps 2.26 (1.65 to 3.06), 31 of 107 at a line change | jumps: 0
+B3 one per wording, no small objects 2.26 (1.65 to 3.06), 31 of 107 at a line change
+   kinds [('9', 35), ('', 33), ('22', 11), ('15', 8), ('16', 6), ('10', 5)]
+B4 without one province: 2.09 (without MaC) to 2.43 [('Dal', 11), ('MaC', 8), ('Afr', 8), ('GeS', 7)]
+   without three find spots 2.14 (1.46 to 3.02), 26 of 92 at a line change
+B5 part of a word 4.99 (3.01 to 8.44), 18 of 67 at a line change
+B5 whole word 1.29 (0.43 to 2.14), 6 of 23 at a line change
+B5 more than a word 1.29 (0.65 to 1.98), 7 of 17 at a line change
+B6 random joins of the same kind from the same stone: average 15.7, most 26, real 31, p 0.0002
+B8 four letters or more 2.50 (1.01 to 4.11), 6 of 14 at a line change
+   two or three letters 2.21 (1.47 to 3.15), 25 of 93 at a line change
+
+== closed
+as frozen R 3.11 (2.35 to 4.01), 46 of 106 at a line change
+inside words R 10.43 (5.85 to 15.59), 14 of 55 at a line change
+B9 wrong letters inside words 1.56 (1.15 to 1.99), 40 of 1432 at a line change
+   wrong letters at the start of a word 0.82 (0.70 to 0.94), 109 of 488 at a line change
+B1 repeats inside words / wrong letters inside words 6.69 (3.52 to 11.22), 14 of 55 at a line change
+   all repeats / all wrong letters 3.32 (2.37 to 4.38), 46 of 106 at a line change
+B2 no jumps 3.11 (2.35 to 4.01), 46 of 106 at a line change | jumps: 0
+B3 one per wording, no small objects 3.14 (2.33 to 3.99), 46 of 104 at a line change
+   kinds [('', 38), ('9', 26), ('22', 11), ('7', 9), ('15', 5), ('16', 5)]
+B4 without one province: 3.00 (without Rom) to 3.26 [('Afr', 14), ('Rom', 10), ('Bri', 9), ('MaC', 8)]
+   without three find spots 3.02 (2.16 to 4.08), 35 of 87 at a line change
+B5 part of a word 5.29 (3.00 to 9.04), 17 of 60 at a line change
+B5 whole word 2.15 (1.28 to 3.07), 13 of 24 at a line change
+B5 more than a word 2.89 (1.90 to 4.01), 16 of 22 at a line change
+B6 random joins of the same kind from the same stone: average 18.2, most 31, real 46, p 0.0002
+B8 four letters or more 2.18 (1.09 to 3.00), 10 of 18 at a line change
+   two or three letters 3.53 (2.51 to 4.73), 36 of 88 at a line change
+
+== both
+as frozen R 2.70 (2.15 to 3.25), 77 of 213 at a line change
+inside words R 9.46 (6.81 to 12.69), 29 of 116 at a line change
+B9 wrong letters inside words 1.45 (1.19 to 1.73), 86 of 3282 at a line change
+   wrong letters at the start of a word 0.74 (0.66 to 0.83), 210 of 1052 at a line change
+B1 repeats inside words / wrong letters inside words 6.53 (4.50 to 9.11), 29 of 116 at a line change
+   all repeats / all wrong letters 3.13 (2.45 to 3.83), 77 of 213 at a line change
+B2 no jumps 2.70 (2.15 to 3.25), 77 of 213 at a line change | jumps: 0
+B3 one per wording, no small objects 2.72 (2.16 to 3.31), 77 of 211 at a line change
+   kinds [('', 71), ('9', 61), ('22', 22), ('15', 13), ('7', 11), ('16', 11)]
+B4 without one province: 2.60 (without MaC) to 2.81 [('Afr', 22), ('MaC', 16), ('Bri', 13), ('Num', 12)]
+   without three find spots 2.59 (2.06 to 3.23), 66 of 192 at a line change
+B5 part of a word 5.13 (3.56 to 7.42), 35 of 127 at a line change
+B5 whole word 1.78 (1.14 to 2.40), 19 of 47 at a line change
+B5 more than a word 2.09 (1.46 to 2.81), 23 of 39 at a line change
+B6 random joins of the same kind from the same stone: average 33.9, most 50, real 77, p 0.0002
+B8 four letters or more 2.29 (1.48 to 3.15), 16 of 32 at a line change
+   two or three letters 2.84 (2.20 to 3.62), 61 of 181 at a line change
+
+B7 rows, closed half, at a line change
+HD000066 | part of a word | jump 1 |  / VICTORIANUS // COMPE / {pe}DITA / VALAUNEIC
+HD001033 | more than a word | jump 1 | SA / NOMINA {a}EORUM QUI IURAVERUNT / {qui} {iuraverunt} AD FONTEM DEAE
+HD002788 | whole word | jump 1 | I / TRIBUNIC POTES XV / {xv} IMP XIII / PONTI
+HD002985 | whole word | jump 1 | X / MENSES V DIES II / DEPOSITUS / {depositus} V IDUS / IULIAS D
+HD003010 | part of a word | jump 1 | UGG / PONTIFICI MAXI / {xi}MO TRB POT P P / PR
+HD004248 | more than a word | jump 1 | U QUEI CATILINAE {su} / SUFRAGATUR
+HD004818 | more than a word | jump 1 |  ET FLAVIA EPHYRE {parent} / PARENTES FILIO PIENT
+HD005186 | more than a word | jump 1 |  D M / AELIA SEX F {di} / DIDO Q RU / TILIUS
+HD005340 | part of a word | jump 1 |  M / L SACRINIO CRESCE / {ce}NTI VIXIT ANN / X
+HD007291 | part of a word | jump 1 | A G F HO / NESTA ANNORU / {ru}M LVI M V DIB / XX H
+HD008268 | more than a word | jump 1 | M / PLICIUS COIUGI {pi} / PIENTISSIMAE FE
+HD008394 | more than a word | jump 1 |  DIE LUSIONIS SEU {con} / CONPOSITIONIS SI
+HD010237 | part of a word | jump 1 | S GAU / DIOSUS CUM FRAT / {rat}RIBUS SUIS / A P C
+HD010246 | part of a word | jump 1 | ICXIT / ANIS XXX DECE / {ce}SSIT DIE V / NONA
+HD012802 | part of a word | jump 1 | OIDES / FL VALENTINAE / {nae} CONIUGI / KARIS
+HD012802 | whole word | jump 1 | MAE / DULCISSIMAE ET / {et} PIENTISSIMAE
+HD012802 | whole word | jump 1 |  / {et} PIENTISSIMAE FECIT / {fecit} MECUM AN XXI VI
+HD015775 | whole word | jump 1 | EBUS / SEPTE FECIT {sevia} / SEVIA SUCESSA / ALUMN
+HD016772 | part of a word | jump 1 |  D M S / L OCRATIUS SENA / {na}TUS VIXIT ANNI
+HD017362 | more than a word | jump 1 | ORORI ET PACCIAE {sal} / SALUSTIAE CONIUG
+HD020876 | more than a word | jump 1 | TEMQUE PARIETEM {ve} / VETUSTATE DILAP
+HD021190 | whole word | jump 1 | RINUS ARA / M DE SUO IN / {in} SUO POSU / IT L L M
+HD021425 | whole word | jump 1 | ETEREA HUIC LOCO VIA / {via} LIBERA DATUR E
+HD022606 | part of a word | jump 1 | RTO SUO INDULGENTIS / {tis}SIMO ET LIBERT
+HD023595 | part of a word | jump 1 | IUSMODI ANTEHAC CON / {con}SUETUDO FUERI
+HD023676 | part of a word | jump 1 |  LIB PAT / M VALIR / {ir}IUS VI / CTOR DEC
+HD024969 | whole word | jump 1 | LPIA TORQUATA C R ET / {et} I BRITANNICA C
+HD025744 | whole word | jump 1 | UI MILITAVERUNT IN / {in} CLASSE MISENE
+HD025750 | part of a word | jump 1 | ATER PATRIAE / PROCO / {co}NSULI AB / ALA M P
+HD026334 | more than a word | jump 1 | UM / CII NU / MIDARUM {ci} / CIVITAS VAZA / LIT
+HD026730 | more than a word | jump 1 | RITUM AD FELICIS {an} / ANNOS PROVEXIT S
+HD030785 | more than a word | jump 1 |  NOMINE ADMIRARI {se} / SENATUM QUOD MAN
+HD035454 | whole word | jump 1 | S / LIMINA INFERNA SIVE / {sive} SUPERNA /// VOS PR
+HD039560 | whole word | jump 1 | TIO SURO PROCULO {leg} / LEG PR PR A IUV / M P XV
+HD040079 | part of a word | jump 1 |  D M S / C BOMBI / {bi}US SEX / FILIUS / M
+HD040216 | more than a word | jump 1 |  D M S / L CAECILIUS {cres} / CRESCENS V A / LXXX H S
+HD041413 | more than a word | jump 1 |  / SAFIDIA / PISTRIX V A / {v} {a} CI H S E
+HD041447 | whole word | jump 1 | A QUIN / VIXIT ANIS / {lxxxi} / LXXXI
+HD044939 | more than a word | jump 1 | G / AUR EPIC / TESIS P {sal} / SALUTE SUA ET / SUOR
+HD051207 | part of a word | jump 1 |  FE / CIT / IC SEPERITUS / {us} EST
+HD056909 | part of a word | jump 1 | IA MAT / RI ET ADITORI / {ri} PATRI DEF AN VL
+HD061616 | whole word | jump 1 | ARIAS CLAVERUNT ET / {et} EX / PORTAVERUN
+HD070206 | part of a word | jump 1 |  MARTI / BELATUCADRO / {ro} AUR NICAN / OR V S
+HD072444 | more than a word | jump 1 | B / ERAE PRO SA / LUTE SUA ET / {sua} {et} SUO / RUM AUREL / V
+HD076069 | more than a word | jump 1 |  {le} / LEG XXII A
+HD081380 | part of a word | jump 1 |  SENN SENOVIRI / {viri}

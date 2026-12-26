@@ -1,0 +1,7 @@
+file,step,rows_in,rows_out,reason
+edh,all records,82450,82450,
+edh,has a text,82450,81975,no transcribed text
+edh,at least one sure letter,81975,80573,nothing left on the stone but restorations or symbols
+edh,open half,80573,40958,"other half kept closed, split by find spot"
+repeats-open,runs of letters cut by mistake,904,107,307 repeats of one letter and 490 that repeat nothing are counted apart
+repeats-closed,runs of letters cut by mistake,859,106,272 repeats of one letter and 481 that repeat nothing are counted apart

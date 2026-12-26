@@ -1,0 +1,11 @@
+as in the paper 1.20 (0.98 to 1.44), 155 against 417
+W1 1.54 (1.29 to 1.79), 212 against 360
+W2 1.32 (1.07 to 1.58), 155 against 360
+   the three alone 2.81 (2.09 to 3.63), 57 against 360
+    CE 3.95 (2.38 to 5.57), 27 against 360
+    NR 2.86 (1.37 to 4.70), 17 against 360
+    RS 1.74 (0.91 to 2.71), 13 against 360
+keys ['hd_nr', 'provinz', 'land', 'land_sort_de', 'land_sort_en', 'fo_antik', 'fo_modern', 'verw_bezirk', 'fundstelle', 'pl_ancient_loc1', 'koordinaten1', 'pl_ancient_loc2', 'koordinaten2', 'geo_id1', 'geo_id2', 'fundjahr', 'aufbewahrung', 'erhaltung', 'i_gattung', 'i_gattung_sort_de', 'i_gattung_sort_en', 'denkmaltyp', 'felder', 'material', 'hoehe', 'breite', 'tiefe', 'if_h', 'if_b', 'bh', 'ligatur', 'metrik', 'nl_text', 'dat_tag', 'dat_monat', 'dat_jahr_a', 'dat_jahr_e', 'datierung', 'soziales', 'religion']
+W3 from 250 5834 texts 817 slips | cursive 0.83 (0.54 to 1.27), 20 against 76 | with the three 0.98 (0.65 to 1.44), 27 against 69 | capital 7.81 (4.93 to 11.54), 226 against 76
+W3 up to 250 32308 texts 1356 slips | cursive 1.30 (0.92 to 1.69), 60 against 152 | with the three 1.50 (1.04 to 1.96), 76 against 136 | capital 11.60 (9.41 to 14.68), 649 against 152
+W4 one unrelated pair out: 1.20 to 1.26

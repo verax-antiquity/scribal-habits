@@ -1,0 +1,19 @@
+39615 inscriptions, 1833 single wrong letters, 108 set aside as exchanged
+cursive: 13 pairs, 55 slips, 1.17 times neutral (0.83 to 1.52)
+cursive, Bath: 2 pairs, 11 slips, 1.15 times neutral (0.46 to 1.87)
+capital: 29 pairs, 833 slips, 11.26 times neutral (9.06 to 14.29)
+P/T P/C B/L: 3 pairs, 14 slips, 3.46 times neutral (1.80 to 5.85)
+neutral: 122 pairs, 213 slips, 1.00 times neutral (1.00 to 1.00)
+   A I 16 expected 12.0
+   A R 9 expected 4.8
+   P T 7 expected 2.0
+   E S 7 expected 6.1
+   B L 4 expected 0.6
+   C P 3 expected 1.4
+   C I 3 expected 6.0
+   A D 3 expected 2.1
+   E N 2 expected 4.8
+   A C 1 expected 3.8
+   Q U 0 expected 0.7
+   G H 0 expected 0.1
+   A P 0 expected 2.8

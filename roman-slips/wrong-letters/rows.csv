@@ -1,0 +1,7 @@
+file,step,rows_in,rows_out,reason
+edh,all records,82450,82450,
+edh,has a text,82450,81975,no transcribed text
+edh,at least one sure letter,81975,80573,nothing left on the stone but restorations or symbols
+edh,open half,80573,40958,"other half kept closed, split by find spot"
+slips-open,exchanged pairs out,2441,2324,"RI for IR is one slip of order, not two of shape. Corrected loader; the faulty one gave 1652"
+slips-closed,exchanged pairs out,1941,1833,"as above. Corrected loader; the faulty one, used in the frozen run, gave 1365"

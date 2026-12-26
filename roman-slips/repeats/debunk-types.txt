@@ -1,0 +1,34 @@
+== open
+  restart 1.32 (0.63 to 2.17), 6 of 13 at a line change
+  overlap 8.71 (5.13 to 12.56), 15 of 61 at a line change
+  word 1.35 (0.66 to 2.04), 10 of 33 at a line change
+== closed
+  restart 3.54 (2.42 to 4.91), 13 of 15 at a line change
+  overlap 10.43 (5.85 to 15.59), 14 of 55 at a line change
+  word 1.94 (1.25 to 2.62), 19 of 36 at a line change
+== both
+  restart 2.31 (1.59 to 3.22), 19 of 28 at a line change
+  overlap 9.46 (6.81 to 12.69), 29 of 116 at a line change
+  word 1.69 (1.18 to 2.17), 29 of 69 at a line change
+restarts at a line change, both halves:
+   HD007030  / SACRUM / L MURRIUS {fro} / FRONTO VERERA / NUS
+   HD025059 TO PA / TER ET ATTIA {ma} / MATER MERENTIBU
+   HD055730  HONEST MISSIONE {quo} / QUORUM NOMINA SUB
+   HD056215  {at} / ATILIUS M / ATERNU
+   HD068413 TAE CON / IUGE SUAE {an} / ANORUM XXX
+   HD079063  / CIDIU / S MAR // SEX / TO {ci} / CIDI / US PA / TER
+   HD004248 U QUEI CATILINAE {su} / SUFRAGATUR
+   HD004818  ET FLAVIA EPHYRE {parent} / PARENTES FILIO PIENT
+   HD005186  D M / AELIA SEX F {di} / DIDO Q RU / TILIUS
+   HD008268 M / PLICIUS COIUGI {pi} / PIENTISSIMAE FE
+   HD008394  DIE LUSIONIS SEU {con} / CONPOSITIONIS SI
+   HD017362 ORORI ET PACCIAE {sal} / SALUSTIAE CONIUG
+   HD020876 TEMQUE PARIETEM {ve} / VETUSTATE DILAP
+   HD026334 UM / CII NU / MIDARUM {ci} / CIVITAS VAZA / LIT
+   HD026730 RITUM AD FELICIS {an} / ANNOS PROVEXIT S
+   HD030785  NOMINE ADMIRARI {se} / SENATUM QUOD MAN
+   HD040216  D M S / L CAECILIUS {cres} / CRESCENS V A / LXXX H S
+   HD044939 G / AUR EPIC / TESIS P {sal} / SALUTE SUA ET / SUOR
+   HD076069  {le} / LEG XXII A
+material [('', 127), ('Kalkstein', 25), ('Sandstein', 13), ('Bronze', 12), ('Blei', 11), ('Marmor', 7), ('Gesteine', 5), ('Marmor, weiß', 4), ('Holz', 2), ('Tuff', 2), ('Ton', 2), ('Basalt', 1)]
+B3 with clay, metal, glass, bone and wood left out as well 2.51 (2.00 to 3.09), 66 of 185 at a line change

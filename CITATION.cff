@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code or its results, please cite it as below."
+type: software
+title: "scribal-habits: code and results on how scribes and stonecutters worked"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Tyrie
+    given-names: C. J.
+    affiliation: Verax Antiquity
+    orcid: "https://orcid.org/0009-0003-9218-1573"
+repository-code: "https://github.com/verax-antiquity/scribal-habits"
