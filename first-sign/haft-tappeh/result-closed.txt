@@ -1,0 +1,14 @@
+width
+243 lines, 45 tablets
+  first: -0.107 (-0.187 to -0.028)
+  middle: -0.071 (-0.144 to -0.012)
+  last but one: -0.173 (-0.249 to -0.100)
+  last: -0.348 (-0.454 to -0.250)
+  late minus first: -0.065 (-0.149 to +0.024)
+height, for comparison
+243 lines, 45 tablets
+  first: +0.013 (-0.062 to +0.075)
+  middle: -0.003 (-0.071 to +0.054)
+  last but one: +0.079 (-0.011 to +0.148)
+  last: +0.014 (-0.072 to +0.097)
+  late minus first: +0.067 (-0.018 to +0.140)

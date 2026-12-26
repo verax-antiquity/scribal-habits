@@ -1,0 +1,7 @@
+first: slope -0.120, load explains 2.7% of the scatter in width, 1188 signs
+middle: slope -0.154, load explains 5.9% of the scatter in width, 2945 signs
+last but one: slope -0.263, load explains 12.9% of the scatter in width, 1188 signs
+last: slope -0.531, load explains 22.3% of the scatter in width, 1188 signs
+a full line (load in the top tenth) against a light one (bottom tenth): loads differ by 0.54 in log, so a middle sign's width by -8%
+all but the last sign: 16 signs with 8+ tablets, 1839 pairs of tablets; usual difference 0.099, moved by 0.015, that is 15%
+every sign: 20 signs with 8+ tablets, 2515 pairs of tablets; usual difference 0.094, moved by 0.021, that is 23%

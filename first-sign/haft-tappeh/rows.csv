@@ -1,0 +1,6 @@
+file,step,rows_in,rows_out,reason
+signs,box and place in the line readable,10671,9985,"columns shifted, or an empty box"
+signs,front or back,9985,8984,edges and stray values
+signs,one row per place,8984,8830,the same place in the line given twice: first kept
+signs,"in a whole line of 3 or more signs, in one row, left to right",8830,4452,"lines with a sign missing, wrapped or out of order"
+signs,"line of 4 or more, every sign type used 5 times, column with 4 such lines",4452,1493,"too short, too rare a sign, or too few lines to compare"

@@ -1,0 +1,15 @@
+{'under 4 signs': 2766, 'one row': 2493, 'wrapped or out of order': 725, 'a sign missing': 421}
+usable lines 1825 wrapped 268
+all, F -0.067 (-0.096 to -0.039), 1825 lines, 193 tablets
+one row only, F -0.103 (-0.143 to -0.065), 1557 lines, 193 tablets
+wrapped only, F +0.019 (-0.044 to +0.096), 268 lines, 121 tablets
+all, above the median load, F -0.049 (-0.116 to +0.005), 847 lines, 193 tablets
+one row mean load -0.04, mean first-sign squeeze +0.002
+wrapped mean load 0.24, mean first-sign squeeze -0.001
+size shared by a line's signs beyond its load: sd 0.000; first sign's own scatter 0.168
+no planning, longest 15% wrapped, no shared size, as measured: first-sign slope -0.000 (-0.040 to +0.036)
+no planning, longest 15% wrapped, shared size put at half the first sign's scatter: first-sign slope -0.041 (-0.079 to +0.001)
+true second row 139 of 268 ; signs on the second row, middle value 2 of 8
+true second row, F -0.047 (-0.157 to +0.051), 139 lines, 80 tablets
+other, F -0.026 (-0.135 to +0.107), 129 lines, 59 tablets
+mean load: true second row 0.40, other 0.07

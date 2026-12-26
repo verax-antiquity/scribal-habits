@@ -1,0 +1,30 @@
+width
+587 lines, 70 tablets
+  first: -0.110 (-0.162 to -0.065)
+  middle: -0.129 (-0.182 to -0.097)
+  last but one: -0.195 (-0.258 to -0.135)
+  last: -0.448 (-0.555 to -0.370)
+  late minus first: -0.085 (-0.171 to -0.005)
+height, for comparison
+587 lines, 70 tablets
+  first: +0.049 (+0.011 to +0.095)
+  middle: +0.012 (-0.015 to +0.064)
+  last but one: +0.040 (-0.008 to +0.100)
+  last: +0.051 (-0.003 to +0.106)
+  late minus first: -0.009 (-0.057 to +0.044)
+made-up tablets, planted +0.00: first-sign slope averages -0.004, from -0.071 to +0.058
+made-up tablets, planted -0.12: first-sign slope averages -0.103, from -0.170 to -0.040
+Ur III only
+463 lines, 55 tablets
+  first: -0.125 (-0.182 to -0.068)
+  middle: -0.143 (-0.182 to -0.102)
+  last but one: -0.183 (-0.257 to -0.110)
+  last: -0.482 (-0.587 to -0.377)
+  late minus first: -0.057 (-0.156 to +0.045)
+lines not starting with a number
+453 lines, 69 tablets
+  first: -0.115 (-0.183 to -0.063)
+  middle: -0.111 (-0.164 to -0.084)
+  last but one: -0.194 (-0.290 to -0.128)
+  last: -0.481 (-0.622 to -0.384)
+  late minus first: -0.079 (-0.186 to +0.015)

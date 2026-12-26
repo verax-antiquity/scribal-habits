@@ -1,0 +1,8 @@
+counted as numbers: [('DISZ_(1)', 249), ('MIN_(2)', 58), ('U', 34), ('ASZ', 23), ('ASZ.ASZ', 22), ('ESZ5(3)', 21), ('IA2_(5)', 17), ('six_GESZ2', 15), ('four_DISZ', 15), ('one_GESZ2', 14), ('SZUSZANA_(13)', 14), ('ESZ_(3U)', 13), ('BANESZ_(SZ)', 10), ('NINNU_(5U)', 9), ('four_ASZ', 8), ('NIMIN_(4U)', 8), ('BANLIMMU_(SZ.UGE23)', 7), ('SZANABI_(23)', 6), ('two_GESZU', 6), ('USSU_(8)', 5), ('seven_DISZ', 5), ('one_GESZU', 4), ('ESZ6_(ASZ.ASZ.ASZ)', 3), ('BANIA_(SZ._UoverUGE23overGE23)', 2), ('two_GESZ2', 2), ('nine_DISZ', 1), ('five_GESZ2', 1), ('ASZ4_(TAB.TAB.TAB)', 1), ('three_GESZ2', 1), ('four_GESZ2', 1)]
+most common of the others: [('KI', 99), ('ITI_(UDESZ)', 89), ('IGI_(SZI__LIM)', 80), ('MU', 80), ('A', 79), ('SZU+KAR2_(GN-ten_and_SZ-ten)+', 54), ('I', 35), ('LU2', 29), ('U3_(IGI.DIB)', 29), ('UD_(BABBAR)', 29), ('SZE', 26), ('BN', 26), ('UR', 25), ('SZA3_(SZAG4)', 23), ('MASZ2', 23)]
+all -0.067 (-0.096 to -0.039), 1825 lines, 193 tablets
+half 0 -0.052 (-0.099 to -0.012), 885 lines, 90 tablets
+half 1 -0.081 (-0.125 to -0.042), 940 lines, 103 tablets
+not a number -0.083 (-0.120 to -0.051), 1250 lines, 187 tablets
+a number -0.029 (-0.085 to +0.022), 575 lines, 145 tablets
+set aside minus one-row +0.123 (+0.048 to +0.207)

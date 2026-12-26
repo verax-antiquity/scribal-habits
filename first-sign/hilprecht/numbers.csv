@@ -1,0 +1,16 @@
+number,where_in_paper,script_or_file,how_to_get_it
+"-0.13, -0.11, -0.21, -0.09 and ranges; heights",Results,result-closed.txt and result-open.txt,planning.py closed / open
+"Haft Tappeh -0.11, -0.07 and ranges",Results,../haft-tappeh/result-closed.txt,planning.py closed there
+row table,Data,rows.csv and ../haft-tappeh/rows.csv,load.py in each
+"1,188 lines, 146 tablets; checks table, Hilprecht",Data and What could be wrong,debunk-result.txt,"debunk.py, '== both' block"
+"checks table, Haft Tappeh",What could be wrong,debunk-elam.txt,"debunk_elam.py, '== both' block"
+"-0.06 (-0.15 to +0.03), 512 lines",Results,debunk-result.txt,C8 both
+"725, 268, 139 lines; -0.10, -0.07, -0.05; 0.00 and -0.04 with nobody planning",Results and limits,debunk-wrapped.txt,debunk_wrapped.py
+"311 lines, -0.10, -0.07, -0.07",Results,debunk-elam.txt,'second row' block
+5% for twice the load,Abstract,arithmetic,2 to the power -0.07 is 0.953
+"3, 6, 13, 22%; 15 and 23%",Discussion,use-result.txt,use.py
+0.00 on made-up tablets,Method,result-open.txt,'planted +0.00' (-0.004)
+"curved-edge table; 1,739 and 221 lines; -0.08 (-0.18 to -0.01)",What could be wrong,edge-check.txt,"edge_check.py: lines 1 to 4 of '== all lines' for each site; line 2 of Haft Tappeh's '== one-row lines'"
+"set aside: 268 lines, +0.02 (-0.04 to +0.10); Haft Tappeh 28 lines, +0.07",Abstract and Results,debunk-wrapped.txt and debunk-elam.txt,"wrapped only, F"
+"+0.12; halves -0.05 and -0.08; numbers -0.03, others -0.08",Results,review2-check.txt,review2_check.py
+"Ur III only -0.06 and below/above; other periods -0.10; +0.03 and -0.03 in set-aside lines; languages and genres",Data and Results,period-check.txt,period_check.py

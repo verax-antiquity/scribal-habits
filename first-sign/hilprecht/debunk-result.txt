@@ -1,0 +1,52 @@
+narrowest [(36.0, 'DISZ_(1)', ('HS_1048', 'front', '-1'), '4'), (38.0, 'DISZ_(1)', ('HS_1283', 'back', '-1'), '7'), (41.0, 'DISZ_(1)', ('HS_1183', 'back', '-1'), '6'), (41.0, 'MIN_(2)', ('HS_1215', 'front', '-1'), '10'), (41.0, 'SZA3_(SZAG4)', ('HS_1155', 'front', '-1'), '6')]
+widest [(375.0, 'LU2', ('HS_1145', 'front', '-1'), '14'), (384.0, 'LUGAL', ('HS_1151', 'front', '-1'), '6'), (401.0, 'UD_(BABBAR)+DU+', ('HS_1215', 'back', '-1'), '9'), (402.0, 'MA?', ('HS_1053', 'front', '-1'), '5'), (403.0, 'LUGAL', ('HS_1171', 'back', '-1'), '14')]
+row ('HS_1154', 'front', '-1') 9 DISZ_(1) A2 GAM NI SZA3_(SZAG4) [62, 185, 88, 145, 86] load 0.10 first -0.03
+row ('HS_435', 'back', '-1') 3 ME MA ZU BA DU [143, 164, 155, 128, 193] load 0.02 first 0.15
+row ('HS_1121', 'back', '-1') 12 SZE BI BANESZ_(SZ) MIN_(2) SILA3 [106, 142, 143, 58, 136] load -0.39 first 0.13
+row ('HS_1151', 'back', '-1') 12 MIN_(2) SILA3 AN GA2_(MAL) NI SA6 [119, 166, 180, 172, 194, 260] load 0.11 first -0.04
+row ('HS_1239', 'back', '-1') 9 MIN_(2) TUG2_(NM) LUM ZA DU [91, 101, 205, 76, 137] load -0.12 first 0.07
+row ('HS_1303', 'front', '-1') 6 NINNU_(5U) MIN_(2) A2 MASZ ERIM_(ZALAG2) SI MA LUM [129, 103, 182, 90, 87, 91, 124, 88] load 0.29 first 0.06
+row ('HS_1883', 'front', '-1') 25 LI BI UD_(BABBAR) LA BI IR_(GAG-gun) UD_(BABBAR) I NA E LI [203, 181, 124, 158, 160, 165, 124, 155, 132, 139, 166] load -0.29 first 0.07
+row ('HS_1082', 'back', '-1') 8 DISZ_(1) EN UM NI NI [95, 234, 181, 139, 133] load 0.26 first 0.09
+row ('HS_1059', 'back', '-1') 5 SZU+KAR2_(GN-ten_and_SZ-ten)+ SZUSZANA_(13) MA NA MIN_(2) SZANABI_(23) MIR_(NIMGIR) U IA2_(5) [83, 111, 125, 123, 80, 97, 141, 48, 59] load 0.24 first -0.14
+row ('HS_1036', 'front', '-1') 3 KI LUGAL A2 ZI [124, 359, 219, 195] load 0.01 first -0.16
+row ('HS_1239', 'back', '-1') 2 four_DISZ TUG2_(NM) UN IL2_(GA.GN) [101, 123, 270, 300] load 0.00 first 0.08
+row ('HS_1298', 'front', '-1') 5 PA UR AN SZU MA? [153, 179, 164, 122, 107] load 0.11 first 0.11
+row ('HS_357', 'back', '-1') 5 MA AL U2 DIM [184, 292, 191, 311] load -0.21 first -0.00
+row ('HS_1300', 'back', '-1') 1 U IA2_(5) GURUSZ ERIM_(ZALAG2) E2 MAR ZA [71, 125, 140, 98, 179, 167, 79] load 0.17 first -0.24
+row ('HS_1088', 'front', '-1') 3 A2 LU2 SZE3_(ESZ2__GI7__ZI3) GA2_(MAL) [266, 359, 117, 122] load -0.04 first 0.04
+row ('HS_1253', 'back', '-1') 3 IN NA AB SUM [214, 163, 212, 137] load -0.24 first -0.08
+row ('HS_1271', 'front', '1') 10 NU UN SZE E [183, 314, 169, 173] load -0.37 first 0.21
+row ('HS_1153', 'back', '-1') 5 DISZ_(1) BANESZ_(SZ) SZESZ_(URI3) KAL LA [79, 143, 241, 182, 134] load 0.13 first -0.11
+row ('HS_1145', 'front', '-1') 1 DISZ_(1) SZE BA LU2 AN MUNUS_(SAL)+TUG2_(NM)+ [121, 171, 164, 246, 183, 182] load 0.27 first 0.22
+row ('HS_1309', 'back', '-1') 9 DISZ_(1) BANLIMMU_(SZ.UGE23) four_DISZ SILA3 [75, 124, 114, 169] load -0.18 first -0.04
+
+== closed
+as frozen F -0.133 (-0.196 to -0.066), 601 lines, 76 tablets
+as frozen L -0.212 (-0.297 to -0.127), 601 lines, 76 tablets
+C1 above median F -0.151 (-0.282 to -0.023), 280 lines, 76 tablets
+C1 below median F -0.109 (-0.255 to +0.006), 280 lines, 76 tablets
+C2 same first two signs F -0.131 (-0.286 to +0.024), 265 lines, 71 tablets
+C3 one per wording F -0.139 (-0.200 to -0.075), 594 lines, 76 tablets
+C4 minus neighbours' squeeze F -0.167 (-0.233 to -0.093), 601 lines, 76 tablets
+C5 distance to the second sign F -0.238 (-0.314 to -0.158), 601 lines, 76 tablets
+C6 loads swapped inside columns: p F 0.001, L 0.001
+C7 leave one tablet out F: -0.143 to -0.121; without ['HS_2117', 'HS_367', 'HS_2398'] -0.101
+C8 last sign well short of the edge L -0.096 (-0.210 to +0.045), 268 lines, 68 tablets
+C9 same pairs L -0.459 (-0.841 to +0.408), 71 lines, 38 tablets
+C9 one per wording L -0.206 (-0.291 to -0.123), 594 lines, 76 tablets
+
+== both
+as frozen F -0.120 (-0.161 to -0.078), 1188 lines, 146 tablets
+as frozen L -0.143 (-0.204 to -0.082), 1188 lines, 146 tablets
+C1 above median F -0.248 (-0.353 to -0.158), 548 lines, 146 tablets
+C1 below median F -0.081 (-0.158 to +0.004), 549 lines, 146 tablets
+C2 same first two signs F -0.106 (-0.181 to -0.007), 515 lines, 137 tablets
+C3 one per wording F -0.124 (-0.167 to -0.083), 1172 lines, 146 tablets
+C4 minus neighbours' squeeze F -0.145 (-0.194 to -0.095), 1188 lines, 146 tablets
+C5 distance to the second sign F -0.233 (-0.296 to -0.168), 1188 lines, 146 tablets
+C6 loads swapped inside columns: p F 0.001, L 0.001
+C7 leave one tablet out F: -0.129 to -0.115; without ['HS_2117', 'HS_367', 'HS_2398'] -0.106
+C8 last sign well short of the edge L -0.060 (-0.149 to +0.028), 512 lines, 131 tablets
+C9 same pairs L -0.353 (-0.706 to +0.118), 151 lines, 77 tablets
+C9 one per wording L -0.138 (-0.199 to -0.078), 1172 lines, 146 tablets

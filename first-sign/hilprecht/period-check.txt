@@ -1,0 +1,16 @@
+P5 columns ['ID', 'Filename', 'CDLI_Number', 'IRI', '', 'Time_period', 'Language', 'Genre', 'side', 'bbox', 'column', 'line', 'charindex', 'charname', 'transliteration']
+   Time_period [('Ur III (ca. 2100-2000 BC)', 17893), ('ED IIIb (ca. 2500-2340 BC)', 3916), ('Old Assyrian (ca. 1950-1850 BC)', 2902), ('Old Babylonian (ca. 1900-1600 BC)', 2393), ('Early Old Babylonian (ca. 2000-1900 BC)', 847), ('Old Akkadian (ca. 2340-2200 BC)', 444), ('ED IIIa (ca. 2600-2500 BC)', 228), ('', 56), ('back', 31), ('front', 30), ('Neo-Assyrian (ca. 911-612 BC)', 5)]
+   Language [('Sumerian', 23869), ('', 4122), ('Akkadian', 754)]
+   Genre [('Administrative', 20676), ('', 3254), ('Legal', 2104), ('Literary', 1243), ('Scientific', 681), ('Lexical', 418), ('Royal/Monumental', 186), ('Letter', 119), ('Prayer/Incantation', 25), ('_Akkadian', 22), ('Mathematical', 17)]
+all lines -0.067 (-0.096 to -0.039), 1825 lines, 193 tablets
+   below the usual load -0.034 (-0.103 to +0.028), 845 lines, 193 tablets
+   above the usual load -0.049 (-0.116 to +0.005), 847 lines, 193 tablets
+   one row 1557 set aside 268
+P1 Ur III only -0.057 (-0.094 to -0.024), 1217 lines, 136 tablets
+   below the usual load +0.022 (-0.051 to +0.093), 559 lines, 136 tablets
+   above the usual load -0.046 (-0.109 to +0.020), 561 lines, 136 tablets
+P2 the rest -0.105 (-0.199 to -0.037), 473 lines, 50 tablets
+   below the usual load -0.107 (-0.309 to -0.006), 218 lines, 50 tablets
+   above the usual load -0.045 (-0.130 to +0.028), 218 lines, 50 tablets
+P4 true second row 139 mean load +0.403, mean first-sign squeeze +0.027
+P4 other set aside 129 mean load +0.067, mean first-sign squeeze -0.031

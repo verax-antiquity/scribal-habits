@@ -1,0 +1,69 @@
+narrowest [(53.0, 'ASZ', ('HT 07-31-114', 'back', '-1'), '2'), (53.0, 'U', ('HT 07-25-42', 'front', '-1'), '5'), (57.0, '?U', ('HT 07-31-114', 'back', '-1'), '14'), (58.0, 'DISZ_(1)', ('HT 05-13-247', 'back', '-1'), '1'), (66.0, 'ASZ', ('HT 07-31-114', 'back', '-1'), '14')]
+widest [(864.0, 'TU', ('HT 05-13-77', 'back', '-1'), '4'), (868.0, 'AR_(IGI.RI)', ('HT 05-13-156', 'front', '-1'), '4'), (946.0, 'ZI', ('HT 05-13-77', 'back', '-1'), '2'), (966.0, 'ZI', ('HT 05-13-77', 'back', '-1'), '6'), (1059.0, 'U3_(IGI.DIB)', ('HT 05-13-156', 'front', '-1'), '8')]
+row ('HT 07-31-106', 'front', '-1') 7 DI TE TE SZA3_(SZAG4) PA ?A_(KU6) [293, 253, 270, 293, 189, 196] load -0.25 first 0.02
+row ('HT 05-13-200', 'front', '-1') 2 DISZ_(1) AM_(GU4KUR) GI EN LA AN [101, 179, 224, 198, 203, 145] load 0.39 first 0.03
+row ('HT 07-31-134', 'front', '-1') 4 SZA3_(SZAG4) SI MU UD_(BABBAR) BA NA [276, 270, 284, 207, 234, 224] load 0.10 first 0.00
+row ('HT 05-13-54-1', 'back', '-1') 12 AN GISZ_(GESZ) GIGIR_(LAGABBAD) AB PA TU [171, 135, 116, 205, 85, 221] load 0.19 first 0.29
+row ('HT 07-31-138', 'front', '-1') 8 DISZ_(1) IM ME E [138, 353, 230, 268] load -0.66 first 0.05
+row ('HT 07-31-132', 'front', '-1') 2 MIN_(2) ?A_(KU6) AZ_(PIRIGZA) ZI TU [176, 306, 298, 207, 413] load 0.00 first -0.03
+row ('HT 07-31-96', 'back', '-1') 4 SZU LAGAB DISZ_(1) GISZ_(GESZ) TL_(LAGABU) ME+ESZ_(3U)+ [175, 143, 108, 210, 211, 237] load -0.07 first -0.20
+row ('HT 07-31-151', 'back', '-1') 3 TU SZA3_(SZAG4) KAL NU PI [406, 288, 372, 215, 319] load -0.00 first 0.06
+row ('HT 07-31-114', 'front', '-1') 3 ISZ GABA ?U KI DI EN U2 BU_(GID2) [156, 181, 208, 192, 179, 211, 190, 268] load 0.68 first -0.24
+row ('HT 07-31-283', 'front', '-1') 5 MIN_(2) ?A_(KU6) AD DA [168, 168, 248, 210] load -0.04 first 0.15
+row ('HT 07-26-12', 'front', '-1') 7 DISZ_(1) GU DA SZA3_(SZAG4) A NA [148, 328, 283, 245, 129, 237] load 0.07 first 0.02
+row ('HT 05-10-514', 'front', '-1') 3 ISZ GABA ?U GISZ_(GESZ) PAN [269, 226, 233, 153, 147] load 0.05 first 0.08
+row ('HT 07-25-69', 'front', '-1') 7 NIMIN_(4U) IA_(I.A) TAR TA ?U [166, 191, 115, 232, 182] load 0.18 first 0.17
+row ('HT 07-31-137', 'front', '-1') 9 KABI KABI A NA ZU A A [235, 204, 144, 220, 226, 148, 163] load -0.28 first 0.08
+row ('HT 05-13-195', 'back', '-1') 8 U3_(IGI.DIB) KU_(DR__TUKUL__TUSZ) TE IR_(GAG-gun) U2 BU_(GID2) [467, 237, 225, 226, 254, 237] load 0.34 first 0.01
+row ('HT 05-13-130', 'front', '-1') 5 GU DA ME+ESZ_(3U)+ NIMIN_(4U) PA AZ_(PIRIGZA) KABI RA TU [161, 179, 191, 202, 143, 214, 228, 149, 152] load 0.36 first -0.25
+row ('HT 07-31-208', 'back', '-1') 3 MIN_(2) GISZ_(GESZ) PAN DISZ_(1) [117, 159, 182, 102] load -0.21 first -0.09
+row ('HT 05-13-166', 'front', '-1') 6 GISZ_(GESZ) PAN U MAR ESZ_(3U) GI ME+ESZ_(3U)+ [155, 174, 98, 222, 194, 219, 111] load 0.48 first 0.10
+row ('HT 05-13-149', 'front', '-1') 1 IA2_(5) ?A_(KU6) AD DA TU [132, 146, 204, 195, 187] load 0.07 first -0.07
+row ('HT 05-13-77', 'back', '-1') 3 IA2_(5) SZA3_(SZAG4) MU A?_(?INUN) ZI RI IA_(I.A) ASZ [542, 495, 619, 690, 769, 649, 653, 264] load 0.24 first 0.19
+
+== closed
+as frozen F -0.107 (-0.188 to -0.027), 243 lines, 45 tablets
+as frozen L -0.065 (-0.149 to +0.024), 243 lines, 45 tablets
+C1 above median F -0.188 (-0.409 to +0.032), 112 lines, 45 tablets
+C1 below median F -0.036 (-0.237 to +0.115), 111 lines, 45 tablets
+C2 same first two signs F -0.228 (-0.404 to -0.057), 93 lines, 38 tablets
+C3 one per wording F -0.099 (-0.179 to -0.015), 237 lines, 45 tablets
+C4 minus neighbours' squeeze F -0.141 (-0.240 to -0.054), 243 lines, 45 tablets
+C5 distance to the second sign F -0.155 (-0.295 to -0.044), 243 lines, 45 tablets
+C6 loads swapped inside columns: p F 0.003, L 0.125
+C7 leave one tablet out F: -0.124 to -0.095; without ['HT 07-31-133', 'HT 05-13-166', 'HT 05-13-95'] -0.070
+C8 last sign well short of the edge L -0.131 (-0.263 to +0.001), 132 lines, 44 tablets
+C9 same pairs L +0.192 (-0.641 to +0.764), 42 lines, 31 tablets
+C9 one per wording L -0.069 (-0.149 to +0.020), 237 lines, 45 tablets
+
+== both
+as frozen F -0.107 (-0.188 to -0.027), 243 lines, 45 tablets
+as frozen L -0.065 (-0.149 to +0.024), 243 lines, 45 tablets
+C1 above median F -0.188 (-0.409 to +0.032), 112 lines, 45 tablets
+C1 below median F -0.036 (-0.237 to +0.115), 111 lines, 45 tablets
+C2 same first two signs F -0.228 (-0.404 to -0.057), 93 lines, 38 tablets
+C3 one per wording F -0.099 (-0.179 to -0.015), 237 lines, 45 tablets
+C4 minus neighbours' squeeze F -0.141 (-0.240 to -0.054), 243 lines, 45 tablets
+C5 distance to the second sign F -0.155 (-0.295 to -0.044), 243 lines, 45 tablets
+C6 loads swapped inside columns: p F 0.003, L 0.125
+C7 leave one tablet out F: -0.124 to -0.095; without ['HT 07-31-133', 'HT 05-13-166', 'HT 05-13-95'] -0.070
+C8 last sign well short of the edge L -0.131 (-0.263 to +0.001), 132 lines, 44 tablets
+C9 same pairs L +0.192 (-0.641 to +0.764), 42 lines, 31 tablets
+C9 one per wording L -0.069 (-0.149 to +0.020), 237 lines, 45 tablets
+
+== second row
+{'under 4 signs': 1402, 'one row': 653, 'a sign missing': 362, 'wrapped or out of order': 52}
+usable lines 311 wrapped 28
+all, F -0.072 (-0.159 to -0.007), 311 lines, 52 tablets
+one row only, F -0.095 (-0.182 to -0.024), 283 lines, 52 tablets
+wrapped only, F +0.074 (-0.124 to +0.263), 28 lines, 16 tablets
+all, above the median load, F -0.072 (-0.283 to +0.120), 142 lines, 52 tablets
+one row mean load -0.03, mean first-sign squeeze -0.014
+wrapped mean load 0.09, mean first-sign squeeze +0.024
+size shared by a line's signs beyond its load: sd 0.039; first sign's own scatter 0.207
+no planning, longest 9% wrapped, no shared size, as measured: first-sign slope -0.003 (-0.099 to +0.094)
+no planning, longest 9% wrapped, shared size put at half the first sign's scatter: first-sign slope -0.045 (-0.151 to +0.059)
+true second row 4 of 28 ; signs on the second row, middle value 4.5 of 12.5
+true second row, F -0.204 (-0.748 to -0.108), 4 lines, 3 tablets
+other, F -0.062 (-0.389 to +0.180), 24 lines, 15 tablets
+mean load: true second row 0.50, other 0.03

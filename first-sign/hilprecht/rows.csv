@@ -1,0 +1,7 @@
+file,step,rows_in,rows_out,reason
+signs,box and place in the line readable,28745,26734,"a stray semicolon shifted the columns, or an empty box"
+signs,front or back,26734,26706,edges and stray values
+signs,one row per place,26706,26490,the same place in the line given twice: first kept
+signs,"in a whole line of 3 or more signs, in one row, left to right",26490,15789,"lines with a sign missing, wrapped or out of order"
+signs,"line of 4 or more, every sign type used 5 times, column with 4 such lines",15789,6509,"too short, too rare a sign, or too few lines to compare. Open 3217, closed 3292"
+signs,"lines with a second row or a box out of order, put back by debunk_wrapped.py",,,"725 lines of 4+ signs dropped by the one-row rule; 268 usable; 421 more lines have a sign missing"
