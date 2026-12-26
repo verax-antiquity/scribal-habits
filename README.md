@@ -5,9 +5,11 @@ Code, results and papers on how ancient and medieval scribes and stonecutters wo
 | Paper | Folder | DOI |
 |---|---|---|
 | [Two kinds of slip in edited Latin inscriptions: repeats follow the line, wrong letters follow the capitals](papers/two-kinds-of-slip.md) | [`roman-slips`](roman-slips/) | to come |
-| [On cuneiform tablets from the Hilprecht collection and Haft Tappeh, the first sign of a line is slightly narrower when more is to come](papers/first-sign.md) | [`first-sign`](first-sign/) | to come |
+| [On cuneiform tablets from the Hilprecht collection and Haft Tappeh, the first sign of a line is slightly narrower when more is to come](papers/first-sign.md) | [`first-sign`](first-sign/) | [10.5281/zenodo.25662149](https://doi.org/10.5281/zenodo.25662149) |
 
 More papers may be added, each with a folder of its own.
+
+This repository is archived at [10.5281/zenodo.25662142](https://doi.org/10.5281/zenodo.25662142).
 
 ## What was not done
 - No stone, tablet or manuscript was looked at. The Roman paper counts marks made by modern editors, and the cuneiform paper uses boxes that others drew round signs on pictures of tablets.
